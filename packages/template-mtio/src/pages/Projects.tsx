@@ -31,6 +31,25 @@ export function Projects() {
         title="Products I have built, from the problem to the outcome."
         lead="Each study covers the problem, how I approached it, what shipped, and what I learned. I designed and built all of them myself."
       />
+      <Section label="How the projects work" tinted>
+        <div className="grid gap-6 lg:grid-cols-3">
+          {[
+            { name: 'Inboxmill', status: 'Hosted · Sign-in required', steps: ['Import contacts', 'Prepare a campaign', 'Approve and review results'], href: 'https://github.com/magnetoid/Inboxmill' },
+            { name: 'Morpheus OS', status: 'Open-source code', steps: ['Start with the commerce core', 'Enable the plugins you need', 'Operate the store from one platform'], href: 'https://github.com/magnetoid/Morpheus' },
+            { name: 'Janus', status: 'Open-source code', steps: ['Send a request', 'Run the appropriate tools', 'Get the result in your chat'], href: 'https://github.com/magnetoid/Janus-Agent' },
+          ].map(({ name, status, steps, href }) => (
+            <Card key={name}>
+              <p className="font-mono text-xs text-cine-dim">{status} · Workflow diagram</p>
+              <h3 className="mt-3 text-2xl text-cine-text">{name}</h3>
+              <ol className="my-5 list-decimal space-y-2 pl-5 text-cine-dim">
+                {steps.map((step) => <li key={step}>{step}</li>)}
+              </ol>
+              <a className="mt-arrow" href={href}>View {name} source ↗</a>
+              {name === 'Inboxmill' && <a className="mt-arrow mt-3 block" href="https://inboxmill.aispona.com/">Open Inboxmill ↗</a>}
+            </Card>
+          ))}
+        </div>
+      </Section>
       <Section label="AI products & platforms">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {build.map((s) => (
