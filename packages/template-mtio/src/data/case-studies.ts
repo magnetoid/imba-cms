@@ -28,6 +28,29 @@ export interface CaseStudyData {
 }
 
 export const CASE_STUDIES: CaseStudyData[] = [
+  {
+    slug: 'inboxmill',
+    name: 'Inboxmill',
+    url: 'https://inboxmill.aispona.com',
+    year: '2026',
+    category: 'Open source · Email operations',
+    accent: '#14B8A6',
+    tagline: 'Prepare, approve, and track email campaigns in one workspace',
+    hero: 'Inboxmill brings contacts, campaign preparation, and sending activity together in a self-hosted workspace.',
+    summary: 'An open-source email operations app. The hosted instance requires sign-in; the source is public.',
+    role: 'Product design and full-stack development.',
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    stats: [],
+    problem: { title: 'Keep campaign work together', body: 'When contacts, drafts, and delivery checks sit in separate tools, it is hard to tell what is ready to send and what has already gone out.' },
+    approach: [
+      { title: 'Start with contacts', body: 'Import a contact list and choose the audience for a campaign.' },
+      { title: 'Review before sending', body: 'Prepare the campaign, check the intended audience and content, and approve it before sending.' },
+      { title: 'Review activity', body: 'Check sending activity in the same workspace rather than treating approval as delivery confirmation.' },
+    ],
+    features: [{ title: 'Self-hosted deployment', desc: 'The application and worker can run in one container with a PostgreSQL database.' }],
+    outcomes: [],
+    lessons: ['Keep preparation, approval, and sending activity distinct so operators can see where a campaign stands.'],
+  },
   // ────────────────────────────────────────────────────────────
   //   CLEARCOUNT
   // ────────────────────────────────────────────────────────────
